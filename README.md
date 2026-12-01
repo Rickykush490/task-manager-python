@@ -52,12 +52,8 @@ py main.py
 
 ## Autor
 
-Estudante de Técnico em Análise e Desenvolvimento de Sistemas (ADS).
+Estudante do curso Técnico em Desenvolvimento de Sistemas (ADS), em transição de carreira para a área de tecnologia.
 
-Este projeto representa o início da minha jornada prática no desenvolvimento de software e da construção do meu portfólio profissional.
+Este projeto representa uma das minhas primeiras experiências práticas com Python e faz parte da construção do meu portfólio profissional.
 
-Autor
-
-Estudante de Técnico em Análise e Desenvolvimento de Sistemas (ADS).
-
-Primeiro projeto de uma jornada de aprendizado e desenvolvimento na área de tecnologia.
+**GitHub:** [Rickykush490](https://github.com/Rickykush490)
